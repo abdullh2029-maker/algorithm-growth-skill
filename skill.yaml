@@ -1,0 +1,21 @@
+name: algorithm-growth
+title: "Algorithm Growth Skill | مهارة النمو عبر الخوارزمية"
+version: 1.0.0
+description: "Use recommendation algorithms in your favor: 3-second hooks, watch/like/send/save signals, rate-based measurement, stage diagnosis, and an experiment loop."
+languages: [ar, en]
+entry: SKILL.md
+readme: README.md
+tags: [agent-skills, instagram-algorithm, social-media-growth, recommendation-systems, arabic]
+signals: [watch, like, send, save]
+principles:
+- "Hook in the first 3 seconds"
+- "Measure rates, not raw numbers"
+- "Diagnose by stage before changing content"
+- "Change one variable per experiment"
+- "No bought engagement, no bots, no deceptive clickbait"
+metrics:
+  like_rate: "likes / views"
+  save_rate: "saves / views"
+  send_rate: "sends / views"
+  completion_rate: "completed views / views"
+experiment_loop: [hypothesize, publish, measure_rates, diagnose, change_one_variable, repeat]
